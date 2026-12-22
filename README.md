@@ -1,124 +1,36 @@
-
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Shrikant Dapke — AI & Software Developer" width="100%">
-
-<br>
-
-<a href="https://github.com/Shrikant-Dapke">GitHub</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/shrikant-dapke/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://github.com/Shrikant-Dapke/J.A.R.V.I.S">J.A.R.V.I.S</a>
-
-<br><br>
-
-<img src="https://komarev.com/ghpvc/?username=Shrikant-Dapke&style=flat-square&color=1F6FEB&label=PROFILE+VIEWS" alt="Profile views">
-
-</div>
-
----
-
-## 👋 About Me
-
-I'm a Computer Science & Engineering student specializing in **Artificial Intelligence & Analytics** at **MIT ADT University, Pune**.
-
-I'm a developer who enjoys building useful software and understanding the engineering behind it. My interests span full-stack development, AI-powered applications, intelligent automation, and desktop systems.
-
-I like taking ideas beyond prototypes — designing architecture, building products, testing edge cases, and refining the experience.
-
-> **Building what I once wished existed.**
-
-**Areas of Interest:** AI Agents · Full-Stack Engineering · Desktop Applications · Local AI · Automation · System Architecture
-
-## 🚀 Currently Building
-
-### [J.A.R.V.I.S. — Just A Rather Very Intelligent System](https://github.com/Shrikant-Dapke/J.A.R.V.I.S)
-
-An AI-powered desktop assistant designed to turn natural-language requests into structured tasks and execute them through controlled, verifiable tool interactions.
-
-Rather than being just another chatbot, J.A.R.V.I.S. is built around planning, orchestration, execution, and verification.
-
-- **Task Planning:** Converts user requests into structured execution plans.
-- **Tool Orchestration:** Coordinates tools and bounded workflows.
-- **Approval Gates:** Keeps sensitive actions under user control.
-- **Voice Engine:** Integrates local speech recognition and speech generation.
-- **Desktop Experience:** Electron, React, and TypeScript interface.
-- **Local-First Architecture:** Designed around local models and services.
-
-**Technology Stack:**
-
-`Python` `FastAPI` `Electron` `React` `TypeScript` `sherpa-onnx` `Kokoro TTS`
-
-[Explore J.A.R.V.I.S. →](https://github.com/Shrikant-Dapke/J.A.R.V.I.S)
-
-## 💻 Selected Projects
-
-| Project | Description | Focus |
-| :--- | :--- | :--- |
-| [J.A.R.V.I.S.](https://github.com/Shrikant-Dapke/J.A.R.V.I.S) | AI-powered desktop assistant with planning, tools, voice, and execution verification. | AI · Desktop |
-| ShelfSense | Intelligent inventory management platform. | Full Stack · AI |
-| DS Properties | Property and plotting business management system. | Full Stack |
-| MuleGuard | Project focused on detecting and addressing mule-account and financial fraud risks. | AI · Security |
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,ts,java,cpp&theme=dark" alt="Programming languages">
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Shrikant Dapke. Full Stack Developer / AI/ML Developer.">
 </p>
 
-**Frontend & Backend**
-
-<p>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,fastapi,tailwind,electron&theme=dark" alt="Frontend and backend technologies">
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Building what I once wished existed. Autonomous AI agents, desktop systems &amp; full-stack apps. Top 10 at IIT Hyderabad &amp; IIIT Delhi · Rank 7 at RevengersHack. I love building things from scratch, solving problems, and turning ideas into reality through code. I&#x27;m passionate about artificial intelligence, exploring emerging technologies, and creating tools that make a difference. I enjoy experimenting, breaking things, learning how they work, and building something better. Right now: building ATLAS (autonomous agent lifecycle platform) and shipping AI + full-stack systems.">
 </p>
 
-**Databases & Tools**
-
-<p>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode,ollama&theme=dark" alt="Databases and development tools">
+<p align="center">
+  <a href="https://www.linkedin.com/in/shrikant-dapke/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/shrikant-dapke"></a>
+  <a href="https://github.com/Shrikant-Dapke"><img src="assets/link-2.svg" width="32%" alt="GitHub @Shrikant-Dapke"></a>
+  <a href="https://cinebook-phi14.vercel.app"><img src="assets/link-3.svg" width="32%" alt="CineBook Live cinebook-phi14.vercel.app"></a>
 </p>
 
-## 🏆 Hackathons & Achievements
+<p align="center">
+  <img src="assets/header-work.svg" width="100%" alt="Featured work">
+</p>
 
-| Hackathon | Achievement |
-| :--- | :--- |
-| National AI/ML Hackathon — IIT Hyderabad | **6th Position · Top 10** |
-| Foodscope Hackathon — IIIT Delhi | **Top 10**, selected among 84 offline finalists from 1,000+ teams |
-| Revengers Hackathon | **Rank 7** |
+<p align="center">
+  <a href="https://github.com/Shrikant-Dapke/ATLAS-Autonomous-Task-Agent-Lifecycle-System"><img src="assets/project-1.svg" width="49%" alt="ATLAS: Hybrid AI agent platform with DAG workflows, sandboxes, and approval controls."></a>
+  <a href="https://github.com/Shrikant-Dapke/J.A.R.V.I.S"><img src="assets/project-2.svg" width="49%" alt="J.A.R.V.I.S.: Hybrid AI desktop assistant with task planning, voice, and verified execution."></a>
+  <a href="https://github.com/Shrikant-Dapke/ShelfSense"><img src="assets/project-3.svg" width="49%" alt="ShelfSense: Inventory expiry &amp; waste reduction platform on an immutable movement ledger."></a>
+  <a href="https://github.com/Shrikant-Dapke/Movie-Tickit-Booking-System"><img src="assets/project-4.svg" width="49%" alt="CineBook: MERN movie ticket booking system with atomic seat holds and QR tickets."></a>
+</p>
 
-## 💼 Experience
+<p align="center">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: c, cpp, java, py, js, ts, react, nextjs, nodejs, express, mongodb, postgres, redis, tailwind, docker, git">
+</p>
 
-### DS Properties — Summer Internship & Freelance Project
+<p align="center">
+  <img src="profile/city-3d.svg" width="100%" alt="Shrikant-Dapke's last 12 months of contributions as an animated 3D city, one building per day, with commits, pull requests, stars, forks, repos, best streak and top languages. Updated daily.">
+</p>
 
-Worked on a property and plotting business management system, contributing to the development of a practical software solution for business operations.
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="./assets/stats.svg" alt="GitHub statistics" width="100%">
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=Shrikant-Dapke&hide_border=true&background=0D1117&ring=58A6FF&fire=F0883E&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E" width="100%" alt="GitHub contribution streak">
-
-</div>
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/shrikant-dapke/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://github.com/Shrikant-Dapke">
-<img src="https://img.shields.io/badge/GitHub-Follow-21262D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
-
-<br><br>
-
-<sub>Curious by nature. Intentional in design. Always building.</sub>
-
-</div>
+<p align="center">
+  <img src="profile/fish.svg" width="100%" alt="Fish tank: a fish swims through the empty days of Shrikant-Dapke's contribution graph and eats the food in them, while every day with contributions stays. Updated daily.">
+</p>

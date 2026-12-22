@@ -1,0 +1,89 @@
+{
+  "username": "Shrikant-Dapke",
+  "name": "Shrikant Dapke",
+  "accent": "#d7ff3c",
+  "roles": [
+    "Full Stack Developer",
+    "AI/ML Developer"
+  ],
+  "chips": [
+    "@Shrikant-Dapke",
+    "Building what I once wished existed."
+  ],
+  "headlines": [
+    "Building what I once wished existed.",
+    "Autonomous AI agents, desktop systems & full-stack apps.",
+    "Top 10 at IIT Hyderabad & IIIT Delhi · Rank 7 at RevengersHack."
+  ],
+  "about": "I love building things from scratch, solving problems, and turning ideas into reality through code. I'm passionate about artificial intelligence, exploring emerging technologies, and creating tools that make a difference. I enjoy experimenting, breaking things, learning how they work, and building something better.",
+  "now": "building ATLAS (autonomous agent lifecycle platform) and shipping AI + full-stack systems.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/shrikant-dapke",
+      "url": "https://www.linkedin.com/in/shrikant-dapke/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@Shrikant-Dapke",
+      "url": "https://github.com/Shrikant-Dapke"
+    },
+    {
+      "kind": "website",
+      "label": "CineBook Live",
+      "handle": "cinebook-phi14.vercel.app",
+      "url": "https://cinebook-phi14.vercel.app"
+    }
+  ],
+  "work_subtitle": "featured open-source projects",
+  "projects": [
+    {
+      "repo": "ATLAS",
+      "url": "https://github.com/Shrikant-Dapke/ATLAS-Autonomous-Task-Agent-Lifecycle-System",
+      "description": "Hybrid AI agent platform with DAG workflows, sandboxes, and approval controls.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "J.A.R.V.I.S.",
+      "url": "https://github.com/Shrikant-Dapke/J.A.R.V.I.S",
+      "description": "Hybrid AI desktop assistant with task planning, voice, and verified execution.",
+      "language": "Python",
+      "language_color": "#3572A5"
+    },
+    {
+      "repo": "ShelfSense",
+      "url": "https://github.com/Shrikant-Dapke/ShelfSense",
+      "description": "Inventory expiry & waste reduction platform on an immutable movement ledger.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "CineBook",
+      "url": "https://github.com/Shrikant-Dapke/Movie-Tickit-Booking-System",
+      "description": "MERN movie ticket booking system with atomic seat holds and QR tickets.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    }
+  ],
+  "tools": [
+    "c",
+    "cpp",
+    "java",
+    "py",
+    "js",
+    "ts",
+    "react",
+    "nextjs",
+    "nodejs",
+    "express",
+    "mongodb",
+    "postgres",
+    "redis",
+    "tailwind",
+    "docker",
+    "git"
+  ]
+}
